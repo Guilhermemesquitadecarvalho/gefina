@@ -1,8 +1,8 @@
 import { useEffect, useState } from "react";
 
-import {Invoice} from './invoiceType.ts';
+import {Invoice} from '../types/invoiceType.ts';
 
-import InvoiceTable from './InvoiceTable.tsx';
+import InvoiceTable from '../components/InvoiceTable.tsx';
 import { log } from "node:console";
 
 export default function InvoicePage() {
